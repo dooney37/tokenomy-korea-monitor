@@ -13,22 +13,330 @@
       "event_date": "",
       "end_date": "",
       "source_kind": "official_page_change",
-      "kind": "페이지 변경",
+      "kind": "대체 링크 발견",
+      "review_required": true,
+      "review_reasons": [
+        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
+      ],
+      "scope": "unknown",
+      "summary": "k Bootcamp Africa 2026 14 October 2026 Finance West Africa 2026 19-23 October 2026 Beijing AI Study Tour 2026 26-27 May 2027 Future of Finance Summit 2027 Have a Query? Get in Touch with Us Today! The Asian Banker Summit gives you unprecedented opportunities to be a part of the financial value chain and differentiate yourself from the mainstream competition. Grace Zhi sales@tab.global +65 8874 3111 Country/Region Australia (+61) China (+86) Singapore (+65) United Kingdom (+44) United States (+1) UK (+44) UK (+44) USA (+1) Afghanistan (+93) Algeria (+213) Andorra (+376) Angola (+244) Anguilla (",
+      "page_fingerprint": "33b80f2c146060454c5d2a0e",
+      "retrieval_method": "known_page",
+      "speakers": [],
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
+      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
+      "revision": "aabdf4228811bd220fbe910b",
+      "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "change": "updated",
+      "changed_at": "2026-12-09T23:09:43.384304+00:00"
+    },
+    {
+      "id": "page-1d98f31ada978a228b331e93",
+      "title": "Money20/20 Asia in Bangkok | 27 - 29 April 2027",
+      "url": "https://asia.money2020.com/",
+      "source_url": "https://asia.money2020.com/",
+      "watch_id": "money2020",
+      "watch_name": "Money20/20 Asia",
+      "priority": "B",
+      "region": "현행 개최지 미확인",
+      "historical_region": "태국",
+      "event_date": "",
+      "end_date": "",
+      "source_kind": "official_page_change",
+      "kind": "대체 링크 발견",
+      "review_required": true,
+      "review_reasons": [
+        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
+      ],
+      "scope": "unknown",
+      "summary": "Money20/20 Asia in Bangkok | 27 - 29 April 2027 Skip to main content ←Money20/20 Global 27-29 April 2027 | Bangkok Asia's #1 Quality Fintech Show Where Asia Does Business | Queen Sirikit National Convention Center Get pass from USD299 Agenda at a glance SAVE 75% WITH EARLY BIRD RATE Qualifying Country Pass (USD299) | Standard Pass (USD699) 5000+ Attendees (1 in 3 are C-suite) 1900+ Companies (from 95+ countries) 360+ Industry-leading Speakers 200+ Sponsors 150+ Regional & Global Banks Our latest show updates First key",
+      "page_fingerprint": "307d50984233472841170e74",
+      "retrieval_method": "known_page",
+      "speakers": [],
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
+      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
+      "revision": "8391e8105e82a2347787fc7d",
+      "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "change": "updated",
+      "changed_at": "2026-12-09T23:09:43.384304+00:00"
+    },
+    {
+      "id": "page-d625dbacbdfd5feef15e3398",
+      "title": "Speak at Money20/20 Asia | Money20/20 Asia in Bangkok | 27-29 April 2027",
+      "url": "https://asia.money2020.com/program/call-for-content",
+      "source_url": "https://asia.money2020.com/program/call-for-content",
+      "watch_id": "money2020",
+      "watch_name": "Money20/20 Asia",
+      "priority": "B",
+      "region": "현행 개최지 미확인",
+      "historical_region": "태국",
+      "event_date": "",
+      "end_date": "",
+      "source_kind": "official_page_change",
+      "kind": "대체 링크 발견",
+      "review_required": true,
+      "review_reasons": [
+        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
+      ],
+      "scope": "unknown",
+      "summary": "Speak at Money20/20 Asia | Money20/20 Asia in Bangkok | 27-29 April 2027 Skip to main content ←Money20/20 Global Call For Speakers Agenda At-A-Glance 2027 Speakers 2027 Content Theme RiseUp Resources Want to speak at Money20/20 Asia 2027? Call for Speakers now open until 24 December Apply to speak CALL FOR SPEAKERS NOW OPEN The Call for Speakers is now open! Apply by 24 December and join the lineup of 360+ industry experts sharing gamechanging insights about the future of finance across APAC and beyond. Alongside Money20/20 Asia, we're also t",
+      "page_fingerprint": "8edaaf842559c54a559f20cd",
+      "retrieval_method": "known_page",
+      "speakers": [],
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
+      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
+      "revision": "9d1dcab31319069a43826daf",
+      "first_seen_at": "2026-11-09T00:06:13.437754+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "change": "updated",
+      "changed_at": "2026-12-09T23:09:43.384304+00:00"
+    },
+    {
+      "id": "page-c35bf0ba7828fd76127c0839",
+      "title": "Global Finance & Technology Network | GFTN",
+      "url": "https://gftn.co/",
+      "source_url": "https://gftn.co/",
+      "watch_id": "jp-fintech",
+      "watch_name": "GFTN Forum Japan · Japan ETF Conference",
+      "priority": "B",
+      "region": "현행 개최지 미확인",
+      "historical_region": "일본",
+      "event_date": "",
+      "end_date": "",
+      "source_kind": "official_page_change",
+      "kind": "대체 링크 발견",
+      "review_required": true,
+      "review_reasons": [
+        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
+      ],
+      "scope": "unknown",
+      "summary": "tworks built through years of cross-border collaboration. Learn more Coming up next at GFTN GFTN Forum, Japan 24-26 Feb 2027 | Tokyo, Japan The GFTN Forum, Japan is a flagship collaboration with the Japan Financial Services Agency. With a focus on building financial corridors fuelling technology, innovation, entrepreneurship and capital flows and shining a spotlight on the applications of Agentic AI, Quantum Computing and Digital Assets. GFTN Forum, Japan attracts policymakers, financial services leaders, investors and founders to drive fintech innovation in Japan, across Asia and beyond. Lear",
+      "page_fingerprint": "59229b298de87529c7e022fd",
+      "retrieval_method": "known_page",
+      "speakers": [],
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
+      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
+      "revision": "614ada3d415f488fd269c2ea",
+      "first_seen_at": "2026-11-24T00:21:08.291587+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "change": "updated",
+      "changed_at": "2026-12-09T23:09:43.384304+00:00"
+    },
+    {
+      "id": "page-1becf9372a674fc25385aa32",
+      "title": "Capital Meets Policy Dialogue | GFTN",
+      "url": "https://gftn.co/what-we-do/programmes/capital-meets-policy-dialogue",
+      "source_url": "https://gftn.co/what-we-do/programmes/capital-meets-policy-dialogue",
+      "watch_id": "jp-fintech",
+      "watch_name": "GFTN Forum Japan · Japan ETF Conference",
+      "priority": "B",
+      "region": "현행 개최지 미확인",
+      "historical_region": "일본",
+      "event_date": "",
+      "end_date": "",
+      "source_kind": "official_page_change",
+      "kind": "대체 링크 발견",
+      "review_required": true,
+      "review_reasons": [
+        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
+      ],
+      "scope": "unknown",
+      "summary": " and Insights Outputs include whitepapers co-developed with leading institutions and think tanks. × Upcoming Events Jun 2027 | Zurich, Switzerland Point Zero Forum Learn more Get the GFTN Newsletter straight to your inbox Newsletter sign up Subscribe for the latest news and insights shaping the future of finance About GFTN Who we are What we do Who we serve Our Locations GFTN Europe GFTN Japan GFTN India GFTN China GFTN Middle East & Africa GFTN Asia Pacific Get Involved Join the network Be a member Apply to speak Be a partner Learn More Press releases GFTN in the news Privacy Policy Copyright",
+      "page_fingerprint": "c62643da387f1bda2d5d8cf9",
+      "retrieval_method": "known_page",
+      "speakers": [],
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
+      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
+      "revision": "95c65516524719117090933d",
+      "first_seen_at": "2026-11-14T08:43:08.137493+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "change": "updated",
+      "changed_at": "2026-12-09T23:09:43.384304+00:00"
+    },
+    {
+      "id": "page-6548c46d367be0a2dde2565a",
+      "title": "Quantum Finance 2026–2027: From Readiness to Results | GFTN & Q-FINEX",
+      "url": "https://gftn.co/q-finex/quantum-finance-report-2026-2027",
+      "source_url": "https://gftn.co/q-finex/quantum-finance-report-2026-2027",
+      "watch_id": "jp-fintech",
+      "watch_name": "GFTN Forum Japan · Japan ETF Conference",
+      "priority": "B",
+      "region": "현행 개최지 미확인",
+      "historical_region": "일본",
+      "event_date": "",
+      "end_date": "",
+      "source_kind": "official_page_change",
+      "kind": "대체 링크 발견",
+      "review_required": true,
+      "review_reasons": [
+        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
+      ],
+      "scope": "unknown",
+      "summary": "Quantum Finance 2026–2027: From Readiness to Results | GFTN & Q-FINEX What we do What we do GFTN Connections About GFTN Connections GFTN Live Streaming GFTN Forum, Japan Inclusive FinTech Forum Point Zero Forum Silk Road Finance & Technology Forum Tbilisi Finance Summit Singapore FinTech Festival Insights2040 Annual Meetings Global SME Finance Forum Future of Wealth Forum GFTN Select Series GFTN Connect Black Swan Summit About Black Swan Summit Series Black Swan Summit, India Black Swan Summit, A",
+      "page_fingerprint": "eb12c9c8970c8e6b8831f941",
+      "retrieval_method": "fallback_link",
+      "speakers": [],
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
+      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
+      "revision": "05157cf6ca265da32d4ac900",
+      "first_seen_at": "2026-11-18T08:55:16.530275+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "change": "updated",
+      "changed_at": "2026-12-09T23:09:43.384304+00:00"
+    },
+    {
+      "id": "page-93b8ebd0e685eb24db4a66fb",
+      "title": "Content Theme | Money20/20 Asia in Bangkok | 27-29 April 2027",
+      "url": "https://asia.money2020.com/program/themes",
+      "source_url": "https://asia.money2020.com/program/themes",
+      "watch_id": "money2020",
+      "watch_name": "Money20/20 Asia",
+      "priority": "B",
+      "region": "현행 개최지 미확인",
+      "historical_region": "태국",
+      "event_date": "",
+      "end_date": "",
+      "source_kind": "official_page_change",
+      "kind": "대체 링크 발견",
+      "review_required": true,
+      "review_reasons": [
+        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
+      ],
+      "scope": "unknown",
+      "summary": "Content Theme | Money20/20 Asia in Bangkok | 27-29 April 2027 Skip to main content ←Money20/20 Global Call For Speakers Agenda At-A-Glance 2027 Speakers 2027 Content Theme RiseUp Resources Dive into our 2027 content pillars Buy your pass SAVE 75% WITH EARLY BIRD RATE Qualifying Country Pass (USD299) | Standard Pass (USD699) Our content vision for Money20/20 Asia 2027 Our 2027 theme, Rewriting Money for the Next Era , captures Asia's shift from market participation to structural authority. As trust, operations, capital, and regional",
+      "page_fingerprint": "a05cc9319dc4db290f3cff85",
+      "retrieval_method": "fallback_link",
+      "speakers": [],
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
+      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
+      "revision": "e1db0d95728a2ab7e0d40771",
+      "first_seen_at": "2026-11-14T08:43:08.137493+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "change": "updated",
+      "changed_at": "2026-12-09T23:09:43.384304+00:00"
+    },
+    {
+      "id": "page-c5ea626d0352f52e33966dc5",
+      "title": "Vietnam’s APEC 2027 host role seen boosting clout, regional growth lever",
+      "url": "https://vietnamlawmagazine.vn/vietnams-apec-2027-host-role-seen-boosting-clout-regional-growth-lever-81450.html",
+      "source_url": "https://vietnamlawmagazine.vn/vietnams-apec-2027-host-role-seen-boosting-clout-regional-growth-lever-81450.html",
+      "watch_id": "vietnam",
+      "watch_name": "Vietnam RWA Summit · GM Vietnam",
+      "priority": "A",
+      "region": "현행 개최지 미확인",
+      "historical_region": "베트남",
+      "event_date": "",
+      "end_date": "",
+      "source_kind": "official_page_change",
+      "kind": "대체 링크 발견",
+      "review_required": true,
+      "review_reasons": [
+        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
+      ],
+      "scope": "unknown",
+      "summary": "Vietnam’s APEC 2027 host role seen boosting clout, regional growth lever Vietnamlawmagazine News Legal Updates In the Pipeline Business Focus Forum Law Guide Society & Law Profile Courts History & Law Traditions Official Gazette Photos Videos Infographics MegaStory About us Contact Subscribe mask mask News Vietnam’s APEC 2027 host role seen boosting clout, regional growth lever Thursday 12/03/2026 - 09:01 Vietnam’s APEC 2027 chairmanship will burnish its global standing and give the country",
+      "page_fingerprint": "089911f06f2cd5d0a86249f7",
+      "retrieval_method": "known_page",
+      "speakers": [],
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
+      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
+      "revision": "d3abf6596fd426165026ad57",
+      "first_seen_at": "2026-12-03T10:37:07.307687+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "change": "updated",
+      "changed_at": "2026-12-09T23:09:43.384304+00:00"
+    },
+    {
+      "id": "page-696750d33febef21a0cf5d7b",
+      "title": "Webinar: ETFs: Unlocking New Opportunities for UK Investment Platforms - Calastone",
+      "url": "https://www.calastone.com/events/webinar-etfs-unlocking-new-opportunities-for-uk-investment-platforms/",
+      "source_url": "https://www.calastone.com/events/webinar-etfs-unlocking-new-opportunities-for-uk-investment-platforms/",
+      "watch_id": "calastone",
+      "watch_name": "Calastone Connect Forum",
+      "priority": "A",
+      "region": "현행 개최지 미확인",
+      "historical_region": "홍콩·대만·싱가포르",
+      "event_date": "",
+      "end_date": "",
+      "source_kind": "official_page_change",
+      "kind": "2027 언급 발견",
       "review_required": true,
       "review_reasons": [
         "본문에 2027 언급: 행사 개최일·금융 연관성·변경 내용 검수 필요"
       ],
       "scope": "unknown",
-      "summary": "k Bootcamp Africa 2026 14 October 2026 Finance West Africa 2026 19-23 October 2026 Beijing AI Study Tour 2026 26-27 May 2027 Future of Finance Summit 2027 Have a Query? Get in Touch with Us Today! The Asian Banker Summit gives you unprecedented opportunities to be a part of the financial value chain and differentiate yourself from the mainstream competition. Grace Zhi sales@tab.global +65 8874 3111 Country/Region Australia (+61) China (+86) Singapore (+65) United Kingdom (+44) United States (+1) UK (+44) UK (+44) USA (+1) Afghanistan (+93) Algeria (+213) Andorra (+376) Angola (+244) Anguilla (",
-      "page_fingerprint": "33b80f2c146060454c5d2a0e",
+      "summary": "ough the Calastone network, how it works and the benefits it can deliver. Webinar Details : Date: Wednesday, 20 January 2027 Time : 9:00am – 9:30am GMT Format : Live online webinar Who should attend Investment platforms, wealth managers, discretionary fund managers (DFMs), MPS providers, pension providers and asset managers looking to expand or enhance their ETF offering. Register now Discover how your business can capitalise on growing demand for ETFs and make ETF investing more accessible to your customers. × Speakers Scott Maxam Relationship Director - Platforms, UK Sales & RM, Calastone Sh",
+      "page_fingerprint": "71304279073a20741b0e23a0",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 페이지 본문 변화. 시계·배너 등 비의미적 변경 가능.",
-      "revision": "698104b6aa5147da19305adf",
-      "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
-      "change": "updated",
-      "changed_at": "2026-12-09T07:51:47.426132+00:00"
+      "revision": "367d03b7ca0b9509c1723d6a",
+      "first_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "change": "new",
+      "changed_at": "2026-12-09T23:09:43.384304+00:00"
+    },
+    {
+      "id": "page-705a260ebf89454817f39ee1",
+      "title": "Events Archive - Calastone",
+      "url": "https://www.calastone.com/events/",
+      "source_url": "https://www.calastone.com/events/",
+      "watch_id": "calastone",
+      "watch_name": "Calastone Connect Forum",
+      "priority": "A",
+      "region": "현행 개최지 미확인",
+      "historical_region": "홍콩·대만·싱가포르",
+      "event_date": "",
+      "end_date": "",
+      "source_kind": "official_page_change",
+      "kind": "2027 언급 발견",
+      "review_required": true,
+      "review_reasons": [
+        "본문에 2027 언급: 행사 개최일·금융 연관성·변경 내용 검수 필요"
+      ],
+      "scope": "unknown",
+      "summary": " Virtual Event Webinar Events Webinar: ETFs: Unlocking New Opportunities for UK Investment Platforms Webinar 20 January 2027 Past events Association for Financial Professionals 2026 Conference Las Vegas 8 - 11 November 2026 Calastone Connect Forum – Taiwan, 22 October 2026 Taiwan 22 October 2026 Calastone Connect Forum – Hong Kong, 20 October 2026 Hong Kong 20 October 2026 Calastone Connect Forum – Singapore, 15 October 2026 Singapore 15 October 2026 Calastone Connect Forum – Sydney, 13 October 2026 Sydney 13 October 2026 Calastone Connect Forum – London, 8 October 2026 London 8 October 2026 D",
+      "page_fingerprint": "e0cf3e2675112691057aec11",
+      "speakers": [],
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
+      "evidence": "공식 후보 페이지 본문 변화. 시계·배너 등 비의미적 변경 가능.",
+      "revision": "b6f0e06733b5e2da80ebbeeb",
+      "first_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "change": "new",
+      "changed_at": "2026-12-09T23:09:43.384304+00:00"
+    },
+    {
+      "id": "page-77077727cc797d68bef2669c",
+      "title": "Events Archive - Calastone",
+      "url": "https://www.calastone.com/events/",
+      "source_url": "https://www.calastone.com/events/",
+      "watch_id": "calastone",
+      "watch_name": "Calastone Connect Forum",
+      "priority": "A",
+      "region": "현행 개최지 미확인",
+      "historical_region": "홍콩·대만·싱가포르",
+      "event_date": "",
+      "end_date": "",
+      "source_kind": "official_page_change",
+      "kind": "2027 언급 발견",
+      "review_required": true,
+      "review_reasons": [
+        "본문에 2027 언급: 행사 개최일·금융 연관성·변경 내용 검수 필요"
+      ],
+      "scope": "unknown",
+      "summary": " Virtual Event Webinar Events Webinar: ETFs: Unlocking New Opportunities for UK Investment Platforms Webinar 20 January 2027 Past events Association for Financial Professionals 2026 Conference Las Vegas 8 - 11 November 2026 Calastone Connect Forum – Taiwan, 22 October 2026 Taiwan 22 October 2026 Calastone Connect Forum – Hong Kong, 20 October 2026 Hong Kong 20 October 2026 Calastone Connect Forum – Singapore, 15 October 2026 Singapore 15 October 2026 Calastone Connect Forum – Sydney, 13 October 2026 Sydney 13 October 2026 Calastone Connect Forum – London, 8 October 2026 London 8 October 2026 D",
+      "page_fingerprint": "e0cf3e2675112691057aec11",
+      "speakers": [],
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
+      "evidence": "공식 후보 페이지 본문 변화. 시계·배너 등 비의미적 변경 가능.",
+      "revision": "be445c1a44c9c30bc504c624",
+      "first_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
+      "change": "new",
+      "changed_at": "2026-12-09T23:09:43.384304+00:00"
     },
     {
       "id": "page-982ad141e0fbee0bfebbaf39",
@@ -434,221 +742,6 @@
       "changed_at": "2026-12-08T08:30:14.206540+00:00"
     },
     {
-      "id": "page-1d98f31ada978a228b331e93",
-      "title": "Money20/20 Asia in Bangkok | 27 - 29 April 2027",
-      "url": "https://asia.money2020.com/",
-      "source_url": "https://asia.money2020.com/",
-      "watch_id": "money2020",
-      "watch_name": "Money20/20 Asia",
-      "priority": "B",
-      "region": "현행 개최지 미확인",
-      "historical_region": "태국",
-      "event_date": "",
-      "end_date": "",
-      "source_kind": "official_page_change",
-      "kind": "페이지 변경",
-      "review_required": true,
-      "review_reasons": [
-        "본문에 2027 언급: 행사 개최일·금융 연관성·변경 내용 검수 필요"
-      ],
-      "scope": "unknown",
-      "summary": "Money20/20 Asia in Bangkok | 27 - 29 April 2027 Skip to main content ←Money20/20 Global 27-29 April 2027 | Bangkok Asia's #1 Quality Fintech Show Where Asia Does Business | Queen Sirikit National Convention Center Get pass from USD299 Agenda at a glance SAVE 75% WITH EARLY BIRD RATE Qualifying Country Pass (USD299) | Standard Pass (USD699) 5000+ Attendees (1 in 3 are C-suite) 1900+ Companies (from 95+ countries) 360+ Industry-leading Speakers 200+ Sponsors 150+ Regional & Global Banks Our latest show updates First key",
-      "page_fingerprint": "307d50984233472841170e74",
-      "speakers": [],
-      "observed_at": "2026-12-08T08:30:14.206540+00:00",
-      "evidence": "공식 후보 페이지 본문 변화. 시계·배너 등 비의미적 변경 가능.",
-      "revision": "95320fd69d9ff1adfe68f7db",
-      "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-08T08:30:14.206540+00:00",
-      "change": "updated",
-      "changed_at": "2026-12-08T08:30:14.206540+00:00"
-    },
-    {
-      "id": "page-d625dbacbdfd5feef15e3398",
-      "title": "Speak at Money20/20 Asia | Money20/20 Asia in Bangkok | 27-29 April 2027",
-      "url": "https://asia.money2020.com/program/call-for-content",
-      "source_url": "https://asia.money2020.com/program/call-for-content",
-      "watch_id": "money2020",
-      "watch_name": "Money20/20 Asia",
-      "priority": "B",
-      "region": "현행 개최지 미확인",
-      "historical_region": "태국",
-      "event_date": "",
-      "end_date": "",
-      "source_kind": "official_page_change",
-      "kind": "페이지 변경",
-      "review_required": true,
-      "review_reasons": [
-        "본문에 2027 언급: 행사 개최일·금융 연관성·변경 내용 검수 필요"
-      ],
-      "scope": "unknown",
-      "summary": "Speak at Money20/20 Asia | Money20/20 Asia in Bangkok | 27-29 April 2027 Skip to main content ←Money20/20 Global Call For Speakers Agenda At-A-Glance 2027 Speakers 2027 Content Theme RiseUp Resources Want to speak at Money20/20 Asia 2027? Call for Speakers now open until 24 December Apply to speak CALL FOR SPEAKERS NOW OPEN The Call for Speakers is now open! Apply by 24 December and join the lineup of 360+ industry experts sharing gamechanging insights about the future of finance across APAC and beyond. Alongside Money20/20 Asia, we're also t",
-      "page_fingerprint": "8edaaf842559c54a559f20cd",
-      "speakers": [],
-      "observed_at": "2026-12-08T08:30:14.206540+00:00",
-      "evidence": "공식 후보 페이지 본문 변화. 시계·배너 등 비의미적 변경 가능.",
-      "revision": "b34370cbf019878b457bb494",
-      "first_seen_at": "2026-11-09T00:06:13.437754+00:00",
-      "last_seen_at": "2026-12-08T08:30:14.206540+00:00",
-      "change": "updated",
-      "changed_at": "2026-12-08T08:30:14.206540+00:00"
-    },
-    {
-      "id": "page-c35bf0ba7828fd76127c0839",
-      "title": "Global Finance & Technology Network | GFTN",
-      "url": "https://gftn.co/",
-      "source_url": "https://gftn.co/",
-      "watch_id": "jp-fintech",
-      "watch_name": "GFTN Forum Japan · Japan ETF Conference",
-      "priority": "B",
-      "region": "현행 개최지 미확인",
-      "historical_region": "일본",
-      "event_date": "",
-      "end_date": "",
-      "source_kind": "official_page_change",
-      "kind": "대체 링크 발견",
-      "review_required": true,
-      "review_reasons": [
-        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
-      ],
-      "scope": "unknown",
-      "summary": "tworks built through years of cross-border collaboration. Learn more Coming up next at GFTN GFTN Forum, Japan 24-26 Feb 2027 | Tokyo, Japan The GFTN Forum, Japan is a flagship collaboration with the Japan Financial Services Agency. With a focus on building financial corridors fuelling technology, innovation, entrepreneurship and capital flows and shining a spotlight on the applications of Agentic AI, Quantum Computing and Digital Assets. GFTN Forum, Japan attracts policymakers, financial services leaders, investors and founders to drive fintech innovation in Japan, across Asia and beyond. Lear",
-      "page_fingerprint": "7fe07d6d5428318e90f4bf54",
-      "retrieval_method": "known_page",
-      "speakers": [],
-      "observed_at": "2026-12-07T21:28:58.520670+00:00",
-      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
-      "revision": "1a7bfc1b957ef495596e9cf8",
-      "first_seen_at": "2026-11-24T00:21:08.291587+00:00",
-      "last_seen_at": "2026-12-07T21:28:58.520670+00:00",
-      "change": "updated",
-      "changed_at": "2026-12-07T21:28:58.520670+00:00"
-    },
-    {
-      "id": "page-1becf9372a674fc25385aa32",
-      "title": "Capital Meets Policy Dialogue | GFTN",
-      "url": "https://gftn.co/what-we-do/programmes/capital-meets-policy-dialogue",
-      "source_url": "https://gftn.co/what-we-do/programmes/capital-meets-policy-dialogue",
-      "watch_id": "jp-fintech",
-      "watch_name": "GFTN Forum Japan · Japan ETF Conference",
-      "priority": "B",
-      "region": "현행 개최지 미확인",
-      "historical_region": "일본",
-      "event_date": "",
-      "end_date": "",
-      "source_kind": "official_page_change",
-      "kind": "대체 링크 발견",
-      "review_required": true,
-      "review_reasons": [
-        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
-      ],
-      "scope": "unknown",
-      "summary": "ng institutions and think tanks. × Upcoming Events 18-20 Nov 2026 | Singapore Singapore FinTech Festival Learn more Jun 2027 | Zurich, Switzerland Point Zero Forum Learn more Get the GFTN Newsletter straight to your inbox Newsletter sign up Subscribe for the latest news and insights shaping the future of finance About GFTN Who we are What we do Who we serve Our Locations GFTN Europe GFTN Japan GFTN Middle East and Africa GFTN Southeast Asia Get Involved Join the network Be a member Apply to speak Be a partner Learn More Press releases GFTN in the news Privacy Policy Copyright © 2026 Global Fin",
-      "page_fingerprint": "5a08a91605a0f339eebda311",
-      "retrieval_method": "known_page",
-      "speakers": [],
-      "observed_at": "2026-12-07T21:28:58.520670+00:00",
-      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
-      "revision": "992d63cccdc034d154202e54",
-      "first_seen_at": "2026-11-14T08:43:08.137493+00:00",
-      "last_seen_at": "2026-12-07T21:28:58.520670+00:00",
-      "change": "updated",
-      "changed_at": "2026-12-07T21:28:58.520670+00:00"
-    },
-    {
-      "id": "page-6548c46d367be0a2dde2565a",
-      "title": "Quantum Finance 2026–2027: From Readiness to Results | GFTN & Q-FINEX",
-      "url": "https://gftn.co/q-finex/quantum-finance-report-2026-2027",
-      "source_url": "https://gftn.co/q-finex/quantum-finance-report-2026-2027",
-      "watch_id": "jp-fintech",
-      "watch_name": "GFTN Forum Japan · Japan ETF Conference",
-      "priority": "B",
-      "region": "현행 개최지 미확인",
-      "historical_region": "일본",
-      "event_date": "",
-      "end_date": "",
-      "source_kind": "official_page_change",
-      "kind": "대체 링크 발견",
-      "review_required": true,
-      "review_reasons": [
-        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
-      ],
-      "scope": "unknown",
-      "summary": "Quantum Finance 2026–2027: From Readiness to Results | GFTN & Q-FINEX What we do What we do GFTN Connections About GFTN Connections GFTN Live Streaming GFTN Forum, Japan Inclusive FinTech Forum Point Zero Forum Silk Road Finance & Technology Forum Tbilisi Finance Summit Singapore FinTech Festival Insights2040 Annual Meetings Global SME Finance Forum Future of Wealth Forum GFTN Select Series GFTN Connect Black Swan Summit About Black Swan Summit Series Black Swan Summit, India Black Swan Summit, A",
-      "page_fingerprint": "766d82db9494214ceefb43c6",
-      "retrieval_method": "fallback_link",
-      "speakers": [],
-      "observed_at": "2026-12-07T21:28:58.520670+00:00",
-      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
-      "revision": "41c0f09902d1235987fc5cd1",
-      "first_seen_at": "2026-11-18T08:55:16.530275+00:00",
-      "last_seen_at": "2026-12-07T21:28:58.520670+00:00",
-      "change": "updated",
-      "changed_at": "2026-12-07T21:28:58.520670+00:00"
-    },
-    {
-      "id": "page-93b8ebd0e685eb24db4a66fb",
-      "title": "Content Theme | Money20/20 Asia in Bangkok | 27-29 April 2027",
-      "url": "https://asia.money2020.com/program/themes",
-      "source_url": "https://asia.money2020.com/program/themes",
-      "watch_id": "money2020",
-      "watch_name": "Money20/20 Asia",
-      "priority": "B",
-      "region": "현행 개최지 미확인",
-      "historical_region": "태국",
-      "event_date": "",
-      "end_date": "",
-      "source_kind": "official_page_change",
-      "kind": "대체 링크 발견",
-      "review_required": true,
-      "review_reasons": [
-        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
-      ],
-      "scope": "unknown",
-      "summary": "Content Theme | Money20/20 Asia in Bangkok | 27-29 April 2027 Skip to main content ←Money20/20 Global Call For Speakers Agenda At-A-Glance 2027 Speakers 2027 Content Theme RiseUp Resources Dive into our 2027 content pillars Buy your pass SAVE 75% WITH EARLY BIRD RATE Qualifying Country Pass (USD299) | Standard Pass (USD699) Our content vision for Money20/20 Asia 2027 Our 2027 theme, Rewriting Money for the Next Era , captures Asia's shift from market participation to structural authority. As trust, operations, capital, and regional",
-      "page_fingerprint": "a05cc9319dc4db290f3cff85",
-      "retrieval_method": "known_page",
-      "speakers": [],
-      "observed_at": "2026-12-07T21:28:58.520670+00:00",
-      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
-      "revision": "a1ccb75e03ca271e364886b5",
-      "first_seen_at": "2026-11-14T08:43:08.137493+00:00",
-      "last_seen_at": "2026-12-07T21:28:58.520670+00:00",
-      "change": "updated",
-      "changed_at": "2026-12-07T21:28:58.520670+00:00"
-    },
-    {
-      "id": "page-c5ea626d0352f52e33966dc5",
-      "title": "Vietnam’s APEC 2027 host role seen boosting clout, regional growth lever",
-      "url": "https://vietnamlawmagazine.vn/vietnams-apec-2027-host-role-seen-boosting-clout-regional-growth-lever-81450.html",
-      "source_url": "https://vietnamlawmagazine.vn/vietnams-apec-2027-host-role-seen-boosting-clout-regional-growth-lever-81450.html",
-      "watch_id": "vietnam",
-      "watch_name": "Vietnam RWA Summit · GM Vietnam",
-      "priority": "A",
-      "region": "현행 개최지 미확인",
-      "historical_region": "베트남",
-      "event_date": "",
-      "end_date": "",
-      "source_kind": "official_page_change",
-      "kind": "대체 링크 발견",
-      "review_required": true,
-      "review_reasons": [
-        "알려진 출처의 접근 가능한 링크에 2027 언급: 개최일·금융 연관성 검수 필요"
-      ],
-      "scope": "unknown",
-      "summary": "Vietnam’s APEC 2027 host role seen boosting clout, regional growth lever Vietnamlawmagazine News Legal Updates In the Pipeline Business Focus Forum Law Guide Society & Law Profile Courts History & Law Traditions Official Gazette Photos Videos Infographics MegaStory About us Contact Subscribe mask mask News Vietnam’s APEC 2027 host role seen boosting clout, regional growth lever Thursday 12/03/2026 - 09:01 Vietnam’s APEC 2027 chairmanship will burnish its global standing and give the country",
-      "page_fingerprint": "089911f06f2cd5d0a86249f7",
-      "retrieval_method": "sitemap_link",
-      "speakers": [],
-      "observed_at": "2026-12-07T21:28:58.520670+00:00",
-      "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
-      "revision": "04a64313022663497a7ff62b",
-      "first_seen_at": "2026-12-03T10:37:07.307687+00:00",
-      "last_seen_at": "2026-12-07T21:28:58.520670+00:00",
-      "change": "updated",
-      "changed_at": "2026-12-07T21:28:58.520670+00:00"
-    },
-    {
       "id": "page-2c875b10b72f3d45b901930b",
       "title": "Speakers | Money20/20 Asia",
       "url": "https://asia.money2020.com/program/speakers",
@@ -701,11 +794,11 @@
       "page_fingerprint": "f95c5d48c9ac4d9082b9d771",
       "retrieval_method": "sitemap_link",
       "speakers": [],
-      "observed_at": "2026-12-07T21:28:58.520670+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
       "revision": "93a300c7102b790fc300a73f",
       "first_seen_at": "2026-12-07T21:28:58.520670+00:00",
-      "last_seen_at": "2026-12-07T21:28:58.520670+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-12-07T21:28:58.520670+00:00"
     },
@@ -732,11 +825,11 @@
       "page_fingerprint": "459e533348e174983691f715",
       "retrieval_method": "sitemap_link",
       "speakers": [],
-      "observed_at": "2026-12-07T21:28:58.520670+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
       "revision": "17eda2b26cce1ab83c394bac",
       "first_seen_at": "2026-12-07T21:28:58.520670+00:00",
-      "last_seen_at": "2026-12-07T21:28:58.520670+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-12-07T21:28:58.520670+00:00"
     },
@@ -1568,11 +1661,11 @@
       "page_fingerprint": "0ac88e6ce58b474c4b2f33e1",
       "retrieval_method": "known_page",
       "speakers": [],
-      "observed_at": "2026-12-08T08:30:14.206540+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
       "revision": "fd42ba38d1836e009fc294e8",
       "first_seen_at": "2026-11-15T00:05:27.912719+00:00",
-      "last_seen_at": "2026-12-08T08:30:14.206540+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "updated",
       "changed_at": "2026-11-26T00:22:01.046930+00:00"
     },
@@ -1599,11 +1692,11 @@
       "page_fingerprint": "ca1f6d3e39c29585483c706b",
       "retrieval_method": "fallback_link",
       "speakers": [],
-      "observed_at": "2026-12-08T08:30:14.206540+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "알려진 출처의 본문 접근 성공과 2027 언급만 확인. 행사 개최·공식성·스피커 확정을 의미하지 않음.",
       "revision": "1ab4447e1efadcbafc57fefa",
       "first_seen_at": "2026-11-15T00:05:27.912719+00:00",
-      "last_seen_at": "2026-12-08T08:30:14.206540+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "updated",
       "changed_at": "2026-11-26T00:22:01.046930+00:00"
     },
@@ -4171,11 +4264,11 @@
       "summary": "",
       "event_status": "",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "485a4837510793cfbd867657",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4203,11 +4296,11 @@
       "summary": "",
       "event_status": "",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "1c5deda813cdc4573bec8773",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4233,11 +4326,11 @@
       "summary": "TEAMZ SUMMIT 2027 10周年記念。AI、ロボティクス、AIエージェント、AIインフラなど、最先端テクノロジー分野のリーダー、起業家、技術者、投資家が世界中から東京に集結する国際テックカンファレンス。日本の伝統と未来のテクノロジーが融合する特別な空間で、新たなビジネス機会、知識、グローバルなつながりを生み出します。",
       "event_status": "EventScheduled",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "a97fc9f0dbdba313c42d3a88",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4263,11 +4356,11 @@
       "summary": "TEAMZ SUMMIT 2027は、AI展示、Web3展示、メインステージ、着物レンタル、VIPラウンジなど、八芳園の6フロアで開催される大規模なテクノロジーサミットです。",
       "event_status": "EventScheduled",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "f939c2f8d063cb313da7ffc1",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4295,11 +4388,11 @@
       "summary": "",
       "event_status": "",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "9283bc3f437918c9e6883a76",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4325,11 +4418,11 @@
       "summary": "",
       "event_status": "",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "8b283840f55a52c5b425776f",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4357,11 +4450,11 @@
       "summary": "",
       "event_status": "",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "52128521a28dd97de07b01a7",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4522,11 +4615,11 @@
           "url": "https://www.teamz.co.jp/speakers"
         }
       ],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "407d7f5b3ed60ee7595e092d",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4552,11 +4645,11 @@
       "summary": "AI・Web3エコシステムで最も影響力のあるリーダーを一堂に会するVIPディナー。最大200名限定で、サミットが始まる前にコネクションを築き、戦略的な関係を構築するための場となります。",
       "event_status": "EventScheduled",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "fd0e3fefc72988fbb59adab0",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4582,11 +4675,11 @@
       "summary": "TEAMZ SUMMIT 2027の1日目。AI、ロボティクス、AIエージェント、AIインフラを中心とした講演、パネルディスカッション、展示、ネットワーキングを開催します。",
       "event_status": "EventScheduled",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "c4c8a256129e47636719a973",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4612,11 +4705,11 @@
       "summary": "TEAMZ SUMMIT 2027のクロージングを飾るRed Carpet Gala。世界各国から集まるゲストと交流する特別なイブニングイベントです。",
       "event_status": "EventScheduled",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "f616b5fc3cc0b7e6f5d711fa",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4644,11 +4737,11 @@
       "summary": "",
       "event_status": "",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "f9853c9b5e10ba8f54d0f0b9",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4676,11 +4769,11 @@
       "summary": "",
       "event_status": "",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "4c5faa787e243f74df73b0c3",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4706,11 +4799,11 @@
       "summary": "TEAMZ SUMMIT 2027の2日目。世界のテクノロジーリーダーによる講演、パネルディスカッション、展示、ネットワーキングを開催します。",
       "event_status": "EventScheduled",
       "speakers": [],
-      "observed_at": "2026-12-09T07:51:47.426132+00:00",
+      "observed_at": "2026-12-09T23:09:43.384304+00:00",
       "evidence": "공식 후보 사이트의 schema.org Event. 자동 추출이며 사람의 사실 확인을 뜻하지 않음.",
       "revision": "51be95455cfc65ac02ddb5fb",
       "first_seen_at": "2026-11-06T01:09:14.698502+00:00",
-      "last_seen_at": "2026-12-09T07:51:47.426132+00:00",
+      "last_seen_at": "2026-12-09T23:09:43.384304+00:00",
       "change": "new",
       "changed_at": "2026-11-06T01:09:14.698502+00:00"
     },
@@ -4746,6 +4839,827 @@
     }
   ],
   "runs": [
+    {
+      "id": "e86c4c41b12aeb90a60f1f0c",
+      "started_at": "2026-12-09T23:09:43.384304+00:00",
+      "finished_at": "2026-12-09T23:11:43.549434+00:00",
+      "status": "partial",
+      "checked": 93,
+      "succeeded": 45,
+      "failed": 48,
+      "new": 3,
+      "updated": 8,
+      "checks": [
+        {
+          "id": "rss-24c0cef68031c06a887c81e6",
+          "name": "한국어 · 상품·사업",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-c31cc5634863e74df8d877be",
+          "name": "English · institutional finance",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-564ce7bbb2c88c7ba1be57a9",
+          "name": "日本語 · 金融実務",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-f1f03e363b45614240ee6aad",
+          "name": "简体中文 · 机构金融",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-8e260af73b9954457b3012dc",
+          "name": "繁體中文 · 香港·台灣",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-b99480d9b7fea0e8adb9a9d9",
+          "name": "공개·변경 신호",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-e05945d60023add5f86f3806",
+          "name": "동남아 현지어 · 확장 탐색",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-7aee8e6325ab5a813f839dcb",
+          "name": "Digital Assets Asia",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-222770e156d93559d2fc24d3",
+          "name": "ONCHAIN · 방콕",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-7a29f46f324f4145ea08f67e",
+          "name": "Calastone Connect Forum",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-da96e11c1389219c91953bec",
+          "name": "대만은행 귀금속 RWA 포럼",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-9aa4427105e4af9ba0ec9771",
+          "name": "FIN/SUM · Japan Fintech Week",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-664ebff818509c46742ff51d",
+          "name": "The Capital Summit Tokyo",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-7adbbb3bbcbedcd7c04ec4be",
+          "name": "Onchain Finance Summit · Pacific Meta",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-4f5191fae97e61a04386c030",
+          "name": "코스콤 토큰증권 매칭데이",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-6460329876dc2946d8093a2e",
+          "name": "토크노미 코리아",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-e4c32bc0d06229334a341788",
+          "name": "BTCON RWA Summit",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-a0838f08989b9bb10f736ef5",
+          "name": "한국 토큰증권 정책·산업 세미나",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-419c427e0689694cec32699c",
+          "name": "이데일리 디지털자산포럼",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-c922ffeb16599fc8b954f21a",
+          "name": "한국금융미래포럼 · 블록체인 비즈니스 포럼",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-6741b1c36c438082c4ccf613",
+          "name": "Hong Kong Web3 Festival",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-963b30ef59e67c83b5ffc376",
+          "name": "Liquidity · LTP",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-45bb41bde1a36538d5fb7cfc",
+          "name": "CCXAP RWA 라운드테이블",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-c98cb4833425593f04691254",
+          "name": "Hong Kong Digital Finance Summit · HKIFA",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-091aca27503b0fb2f8c83129",
+          "name": "Asia Onchain Finance Summit · 홍콩 사이드행사",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-700b6dd36ff0f2adcb11c8df",
+          "name": "CryptoFi Forum · MetaEra",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-cc756f6e2d6bb5e453c37d4e",
+          "name": "TEAMZ Summit",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-759456dd4c9dc69c2fc69a71",
+          "name": "WebX · IVS Crypto",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-58ae566ee0322341ab2d7785",
+          "name": "GFTN Forum Japan · Japan ETF Conference",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-bd42ea6f1ced81d5f296e20c",
+          "name": "Money20/20 Asia",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-e237de6636e49ed40539feef",
+          "name": "The Asian Banker Summit",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-0f3555310fe372ab6e916059",
+          "name": "Southeast Asia Blockchain Week · Token X",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-a0753e409e6cafaa8152075e",
+          "name": "Vietnam RWA Summit · GM Vietnam",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-7382ed56a16e4b683805a235",
+          "name": "Malaysia · Philippine Blockchain Week",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-df6d97d220c0395200d74b1c",
+          "name": "陸家嘴論壇 · Lujiazui Forum",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-fcbd72be1c5618a3af106447",
+          "name": "BEYOND Expo · Web2+3 Summit",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-b11032e462f111f9457efa94",
+          "name": "대만 RWA·스테이블코인 포럼",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "rss-aaefd0be5a1123a865aa5a86",
+          "name": "기간 외·일정 이동 경계 감시",
+          "url": "",
+          "status": "failed",
+          "method": "rss",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots.txt disallows this URL"
+        },
+        {
+          "id": "news-api-b0bf2cec538d2deab9199989",
+          "name": "GDELT 공개 뉴스 API",
+          "url": "",
+          "status": "failed",
+          "method": "news_api",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "id": "news-api-11cdd1b7b9cdaf9bb9334e33",
+          "name": "GDELT 공개 뉴스 API",
+          "url": "",
+          "status": "failed",
+          "method": "news_api",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "id": "direct-1bf2774c887b96e77982cddc",
+          "name": "Digital Assets Asia",
+          "url": "https://www.digitalassetsasia.net/",
+          "status": "failed",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "robots unavailable: HTTP 403"
+        },
+        {
+          "id": "direct-705a260ebf89454817f39ee1",
+          "name": "Calastone Connect Forum",
+          "url": "https://www.calastone.com/events/",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 1
+        },
+        {
+          "id": "direct-77077727cc797d68bef2669c",
+          "name": "Calastone Connect Forum",
+          "url": "https://www.calastone.com/events",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 2
+        },
+        {
+          "id": "direct-696750d33febef21a0cf5d7b",
+          "name": "Calastone Connect Forum",
+          "url": "https://www.calastone.com/events/webinar-etfs-unlocking-new-opportunities-for-uk-investment-platforms/",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 3
+        },
+        {
+          "id": "direct-4c8e18b6c7adc724df37560d",
+          "name": "FIN/SUM · Japan Fintech Week",
+          "url": "https://www.finsum.jp/en_index.html",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 0
+        },
+        {
+          "id": "direct-08b5512d00ecfedf6019bc27",
+          "name": "FIN/SUM · Japan Fintech Week",
+          "url": "https://event.nikkei.com/finsum/2026/",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 0
+        },
+        {
+          "id": "direct-e9bd1378b9e6eda73f28329a",
+          "name": "FIN/SUM · Japan Fintech Week",
+          "url": "https://event.nikkei.com/finsum/2025/",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 0
+        },
+        {
+          "id": "direct-e703166520b6f20b07f8b6b5",
+          "name": "이데일리 디지털자산포럼",
+          "url": "https://vaf.edaily.co.kr/",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 0
+        },
+        {
+          "id": "direct-c830ad03bd2a2b7efc516dee",
+          "name": "Hong Kong Web3 Festival",
+          "url": "https://www.web3festival.org/",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 0
+        },
+        {
+          "id": "direct-982ad141e0fbee0bfebbaf39",
+          "name": "TEAMZ Summit",
+          "url": "https://www.teamz.co.jp/",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 5
+        },
+        {
+          "id": "direct-aecfb2e437c40438b5b5aa7d",
+          "name": "TEAMZ Summit",
+          "url": "https://www.teamz.co.jp/2027/the-program",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 13
+        },
+        {
+          "id": "direct-eb66cb87634a14ee13aee6b2",
+          "name": "TEAMZ Summit",
+          "url": "https://www.teamz.co.jp/speakers",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 14
+        },
+        {
+          "id": "direct-1d98f31ada978a228b331e93",
+          "name": "Money20/20 Asia",
+          "url": "https://asia.money2020.com/",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 0
+        },
+        {
+          "id": "direct-2c875b10b72f3d45b901930b",
+          "name": "Money20/20 Asia",
+          "url": "https://asia.money2020.com/program/speakers",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 0
+        },
+        {
+          "id": "direct-d625dbacbdfd5feef15e3398",
+          "name": "Money20/20 Asia",
+          "url": "https://asia.money2020.com/program/call-for-content",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 0
+        },
+        {
+          "id": "direct-ac372f0df72e3aa64012b9db",
+          "name": "The Asian Banker Summit",
+          "url": "https://forums.theasianbanker.com/summit/home",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 0
+        },
+        {
+          "id": "direct-305433a0971be15032efcaa5",
+          "name": "The Asian Banker Summit",
+          "url": "https://forums.theasianbanker.com/summit/speakers",
+          "status": "ok",
+          "method": "html",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "count": 0
+        },
+        {
+          "id": "recovery-c35bf0ba7828fd76127c0839",
+          "name": "GFTN Forum Japan · Japan ETF Conference",
+          "url": "https://gftn.co/",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-1becf9372a674fc25385aa32",
+          "name": "GFTN Forum Japan · Japan ETF Conference",
+          "url": "https://gftn.co/what-we-do/programmes/capital-meets-policy-dialogue",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-c7cbf76b91291554a2215204",
+          "name": "GFTN Forum Japan · Japan ETF Conference",
+          "url": "https://gftn.co/sitemap.xml",
+          "status": "failed",
+          "method": "sitemap",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "Response exceeded safety limit"
+        },
+        {
+          "id": "recovery-6548c46d367be0a2dde2565a",
+          "name": "GFTN Forum Japan · Japan ETF Conference",
+          "url": "https://gftn.co/q-finex/quantum-finance-report-2026-2027",
+          "status": "ok",
+          "method": "fallback_link",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-1d98f31ada978a228b331e93",
+          "name": "Money20/20 Asia",
+          "url": "https://asia.money2020.com/",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-d625dbacbdfd5feef15e3398",
+          "name": "Money20/20 Asia",
+          "url": "https://asia.money2020.com/program/call-for-content",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-b1b78e038221b1cfa506fd7f",
+          "name": "Money20/20 Asia",
+          "url": "https://asia.money2020.com/sitemap.xml",
+          "status": "ok",
+          "method": "sitemap",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-93b8ebd0e685eb24db4a66fb",
+          "name": "Money20/20 Asia",
+          "url": "https://asia.money2020.com/program/themes",
+          "status": "ok",
+          "method": "fallback_link",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-ac372f0df72e3aa64012b9db",
+          "name": "The Asian Banker Summit",
+          "url": "https://forums.theasianbanker.com/summit/home",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-ea14ab8b080872c1e1ed175b",
+          "name": "The Asian Banker Summit",
+          "url": "https://forums.theasianbanker.com/",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-4f49b6af48576a54f5b05405",
+          "name": "The Asian Banker Summit",
+          "url": "https://forums.theasianbanker.com/sitemap.xml",
+          "status": "failed",
+          "method": "sitemap",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "Redirect left the known source host; manual approval required"
+        },
+        {
+          "id": "recovery-d189e6044d5bd0323b4654a4",
+          "name": "The Asian Banker Summit",
+          "url": "https://forums.theasianbanker.com/summit2016",
+          "status": "ok",
+          "method": "fallback_link",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-551b80fb4457f49e40d8d419",
+          "name": "The Asian Banker Summit",
+          "url": "https://forums.theasianbanker.com/summit2015",
+          "status": "ok",
+          "method": "fallback_link",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-4aba0a8ad56774ca9748d61d",
+          "name": "The Asian Banker Summit",
+          "url": "https://forums.theasianbanker.com/summit2014/",
+          "status": "ok",
+          "method": "fallback_link",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-04da03eb3f0df416b61c2f29",
+          "name": "The Asian Banker Summit",
+          "url": "https://forums.theasianbanker.com/summit2013/",
+          "status": "ok",
+          "method": "fallback_link",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-b0b0d6bda2fd6064bcef6882",
+          "name": "Southeast Asia Blockchain Week · Token X",
+          "url": "https://www.eventpop.me/e/21478/tokenization-summit-2024",
+          "status": "failed",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "id": "recovery-e28665641f91e8dd81cb5ca9",
+          "name": "Southeast Asia Blockchain Week · Token X",
+          "url": "https://www.eventpop.me/",
+          "status": "failed",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "id": "recovery-c5a61a27a6ba059d362db823",
+          "name": "Southeast Asia Blockchain Week · Token X",
+          "url": "https://www.eventpop.me/sitemap.xml",
+          "status": "failed",
+          "method": "sitemap",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "id": "recovery-4821aaf9d6dfa57d42c54d04",
+          "name": "Vietnam RWA Summit · GM Vietnam",
+          "url": "https://vietnamlawmagazine.vn/vietnam-rwa-summit-2026-highlights-need-to-balance-innovation-with-risk-management-80072.html",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-c5ea626d0352f52e33966dc5",
+          "name": "Vietnam RWA Summit · GM Vietnam",
+          "url": "https://vietnamlawmagazine.vn/vietnams-apec-2027-host-role-seen-boosting-clout-regional-growth-lever-81450.html",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-f00fcfefe37e0611ecb4d95d",
+          "name": "Vietnam RWA Summit · GM Vietnam",
+          "url": "https://vietnamlawmagazine.vn/sitemap.xml",
+          "status": "ok",
+          "method": "sitemap",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-e9972394d6db6c012935efc2",
+          "name": "Vietnam RWA Summit · GM Vietnam",
+          "url": "https://vietnamlawmagazine.vn/sitemaps/news-2026-12.xml",
+          "status": "ok",
+          "method": "sitemap",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-8a0cbd29b4fff653547bd0c3",
+          "name": "Vietnam RWA Summit · GM Vietnam",
+          "url": "https://vietnamlawmagazine.vn/vietnams-hosting-of-apec-2027-to-help-foster-regional-economic-cooperation-expert-81428.html",
+          "status": "ok",
+          "method": "sitemap_link",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-c1eb11e38eec8ad646354362",
+          "name": "Vietnam RWA Summit · GM Vietnam",
+          "url": "https://vietnamlawmagazine.vn/vietnam-to-host-around-200-apec-2027-activities-across-seven-localities-81476.html",
+          "status": "ok",
+          "method": "sitemap_link",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-2157288c3818907a427c4b08",
+          "name": "Malaysia · Philippine Blockchain Week",
+          "url": "https://myblockchainweek.com/agenda",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-1094003d05b630150e2c8343",
+          "name": "Malaysia · Philippine Blockchain Week",
+          "url": "https://myblockchainweek.com/",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-e669bc0112973d75ddea8124",
+          "name": "Malaysia · Philippine Blockchain Week",
+          "url": "https://myblockchainweek.com/sitemap.xml",
+          "status": "failed",
+          "method": "sitemap",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "Sitemap parse failed: not well-formed (invalid token): line 11, column 24"
+        },
+        {
+          "id": "recovery-f230214b58609e880291e3bb",
+          "name": "Malaysia · Philippine Blockchain Week",
+          "url": "https://myblockchainweek.com/speakers",
+          "status": "ok",
+          "method": "fallback_link",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-4c47e37b3897cc0473de2a17",
+          "name": "Malaysia · Philippine Blockchain Week",
+          "url": "https://myblockchainweek.com/become/speaker",
+          "status": "ok",
+          "method": "fallback_link",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-99154e6f40a5efddf27ca90d",
+          "name": "陸家嘴論壇 · Lujiazui Forum",
+          "url": "https://jrj.sh.gov.cn/",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-0991e53c0a33a514c828880d",
+          "name": "陸家嘴論壇 · Lujiazui Forum",
+          "url": "https://jrj.sh.gov.cn/sitemap.xml",
+          "status": "failed",
+          "method": "sitemap",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "id": "recovery-31f0a354d2fd315beeebc48c",
+          "name": "BEYOND Expo · Web2+3 Summit",
+          "url": "https://www.beyondexpo.com/",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-6db94e899b8ad9d7ffa896cd",
+          "name": "BEYOND Expo · Web2+3 Summit",
+          "url": "https://www.beyondexpo.com/en/2027/",
+          "status": "ok",
+          "method": "known_page",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-b56167ef3b07b6a72ec971a5",
+          "name": "BEYOND Expo · Web2+3 Summit",
+          "url": "http://www.beyondexpo.com/sitemap_index.xml",
+          "status": "ok",
+          "method": "sitemap",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-950cd616f96f95ee76f01ce8",
+          "name": "BEYOND Expo · Web2+3 Summit",
+          "url": "http://www.beyondexpo.com/post-sitemap.xml",
+          "status": "ok",
+          "method": "sitemap",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        },
+        {
+          "id": "recovery-b3af6f7e53dc1ad11896d611",
+          "name": "BEYOND Expo · Web2+3 Summit",
+          "url": "https://www.beyondexpo.com/zh/2027/",
+          "status": "ok",
+          "method": "fallback_link",
+          "checked_at": "2026-12-09T23:09:43.384304+00:00"
+        }
+      ]
+    },
     {
       "id": "1647f7af0617b7886007e9b2",
       "started_at": "2026-12-09T07:51:47.426132+00:00",
@@ -26837,761 +27751,11 @@
           "checked_at": "2026-11-26T00:22:01.046930+00:00"
         }
       ]
-    },
-    {
-      "id": "61e3a2892b17fe4ef68ce5b2",
-      "started_at": "2026-11-25T08:58:00.059465+00:00",
-      "finished_at": "2026-11-25T08:59:18.372221+00:00",
-      "status": "partial",
-      "checked": 84,
-      "succeeded": 35,
-      "failed": 49,
-      "new": 0,
-      "updated": 3,
-      "checks": [
-        {
-          "id": "rss-24c0cef68031c06a887c81e6",
-          "name": "한국어 · 상품·사업",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-c31cc5634863e74df8d877be",
-          "name": "English · institutional finance",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-564ce7bbb2c88c7ba1be57a9",
-          "name": "日本語 · 金融実務",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-f1f03e363b45614240ee6aad",
-          "name": "简体中文 · 机构金融",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-8e260af73b9954457b3012dc",
-          "name": "繁體中文 · 香港·台灣",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-b99480d9b7fea0e8adb9a9d9",
-          "name": "공개·변경 신호",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-e05945d60023add5f86f3806",
-          "name": "동남아 현지어 · 확장 탐색",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-7aee8e6325ab5a813f839dcb",
-          "name": "Digital Assets Asia",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-222770e156d93559d2fc24d3",
-          "name": "ONCHAIN · 방콕",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-7a29f46f324f4145ea08f67e",
-          "name": "Calastone Connect Forum",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-da96e11c1389219c91953bec",
-          "name": "대만은행 귀금속 RWA 포럼",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-9aa4427105e4af9ba0ec9771",
-          "name": "FIN/SUM · Japan Fintech Week",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-664ebff818509c46742ff51d",
-          "name": "The Capital Summit Tokyo",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-7adbbb3bbcbedcd7c04ec4be",
-          "name": "Onchain Finance Summit · Pacific Meta",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-4f5191fae97e61a04386c030",
-          "name": "코스콤 토큰증권 매칭데이",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-6460329876dc2946d8093a2e",
-          "name": "토크노미 코리아",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-e4c32bc0d06229334a341788",
-          "name": "BTCON RWA Summit",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-a0838f08989b9bb10f736ef5",
-          "name": "한국 토큰증권 정책·산업 세미나",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-419c427e0689694cec32699c",
-          "name": "이데일리 디지털자산포럼",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-c922ffeb16599fc8b954f21a",
-          "name": "한국금융미래포럼 · 블록체인 비즈니스 포럼",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-6741b1c36c438082c4ccf613",
-          "name": "Hong Kong Web3 Festival",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-963b30ef59e67c83b5ffc376",
-          "name": "Liquidity · LTP",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-45bb41bde1a36538d5fb7cfc",
-          "name": "CCXAP RWA 라운드테이블",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-c98cb4833425593f04691254",
-          "name": "Hong Kong Digital Finance Summit · HKIFA",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-091aca27503b0fb2f8c83129",
-          "name": "Asia Onchain Finance Summit · 홍콩 사이드행사",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-700b6dd36ff0f2adcb11c8df",
-          "name": "CryptoFi Forum · MetaEra",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-cc756f6e2d6bb5e453c37d4e",
-          "name": "TEAMZ Summit",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-759456dd4c9dc69c2fc69a71",
-          "name": "WebX · IVS Crypto",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-58ae566ee0322341ab2d7785",
-          "name": "GFTN Forum Japan · Japan ETF Conference",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-bd42ea6f1ced81d5f296e20c",
-          "name": "Money20/20 Asia",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-e237de6636e49ed40539feef",
-          "name": "The Asian Banker Summit",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-0f3555310fe372ab6e916059",
-          "name": "Southeast Asia Blockchain Week · Token X",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-a0753e409e6cafaa8152075e",
-          "name": "Vietnam RWA Summit · GM Vietnam",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-7382ed56a16e4b683805a235",
-          "name": "Malaysia · Philippine Blockchain Week",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-df6d97d220c0395200d74b1c",
-          "name": "陸家嘴論壇 · Lujiazui Forum",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-fcbd72be1c5618a3af106447",
-          "name": "BEYOND Expo · Web2+3 Summit",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-b11032e462f111f9457efa94",
-          "name": "대만 RWA·스테이블코인 포럼",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "rss-aaefd0be5a1123a865aa5a86",
-          "name": "기간 외·일정 이동 경계 감시",
-          "url": "",
-          "status": "failed",
-          "method": "rss",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots.txt disallows this URL"
-        },
-        {
-          "id": "news-api-b0bf2cec538d2deab9199989",
-          "name": "GDELT 공개 뉴스 API",
-          "url": "",
-          "status": "failed",
-          "method": "news_api",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "id": "news-api-11cdd1b7b9cdaf9bb9334e33",
-          "name": "GDELT 공개 뉴스 API",
-          "url": "",
-          "status": "failed",
-          "method": "news_api",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "HTTP Error 429: Too Many Requests"
-        },
-        {
-          "id": "direct-1bf2774c887b96e77982cddc",
-          "name": "Digital Assets Asia",
-          "url": "https://www.digitalassetsasia.net/",
-          "status": "failed",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "robots unavailable: HTTP 403"
-        },
-        {
-          "id": "direct-705a260ebf89454817f39ee1",
-          "name": "Calastone Connect Forum",
-          "url": "https://www.calastone.com/events/",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "direct-77077727cc797d68bef2669c",
-          "name": "Calastone Connect Forum",
-          "url": "https://www.calastone.com/events",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "direct-058006ff20154a9fbece1a17",
-          "name": "Calastone Connect Forum",
-          "url": "https://www.calastone.com/events/association-for-financial-professionals-2026-conference/",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "direct-4c8e18b6c7adc724df37560d",
-          "name": "FIN/SUM · Japan Fintech Week",
-          "url": "https://www.finsum.jp/en_index.html",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "direct-c4e2bba115a7fa8f3609694c",
-          "name": "FIN/SUM · Japan Fintech Week",
-          "url": "https://www.finsum.jp/en_speakers.html",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "direct-6f6d757b194d2900adb935b9",
-          "name": "FIN/SUM · Japan Fintech Week",
-          "url": "https://www.finsum.jp/en_program_day1.html",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "direct-e703166520b6f20b07f8b6b5",
-          "name": "이데일리 디지털자산포럼",
-          "url": "https://vaf.edaily.co.kr/",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "direct-c830ad03bd2a2b7efc516dee",
-          "name": "Hong Kong Web3 Festival",
-          "url": "https://www.web3festival.org/",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "direct-982ad141e0fbee0bfebbaf39",
-          "name": "TEAMZ Summit",
-          "url": "https://www.teamz.co.jp/",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 5
-        },
-        {
-          "id": "direct-aecfb2e437c40438b5b5aa7d",
-          "name": "TEAMZ Summit",
-          "url": "https://www.teamz.co.jp/2027/the-program",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 13
-        },
-        {
-          "id": "direct-eb66cb87634a14ee13aee6b2",
-          "name": "TEAMZ Summit",
-          "url": "https://www.teamz.co.jp/speakers",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 14
-        },
-        {
-          "id": "direct-1d98f31ada978a228b331e93",
-          "name": "Money20/20 Asia",
-          "url": "https://asia.money2020.com/",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "direct-2c875b10b72f3d45b901930b",
-          "name": "Money20/20 Asia",
-          "url": "https://asia.money2020.com/program/speakers",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "direct-d625dbacbdfd5feef15e3398",
-          "name": "Money20/20 Asia",
-          "url": "https://asia.money2020.com/program/call-for-content",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "direct-ac372f0df72e3aa64012b9db",
-          "name": "The Asian Banker Summit",
-          "url": "https://forums.theasianbanker.com/summit/home",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "direct-305433a0971be15032efcaa5",
-          "name": "The Asian Banker Summit",
-          "url": "https://forums.theasianbanker.com/summit/speakers",
-          "status": "ok",
-          "method": "html",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "count": 0
-        },
-        {
-          "id": "recovery-5cf32950e6bd5421edb7e958",
-          "name": "Liquidity · LTP",
-          "url": "https://www.liquiditytech.com/",
-          "status": "ok",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-333e10e9e4712b4b43cdea7d",
-          "name": "Liquidity · LTP",
-          "url": "https://www.liquiditytech.com/en",
-          "status": "ok",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-38510b7aa1e24f4b1d379570",
-          "name": "Liquidity · LTP",
-          "url": "https://www.liquiditytech.com/sitemap.xml",
-          "status": "ok",
-          "method": "sitemap",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-9175a10c8470a16c971e51e7",
-          "name": "CCXAP RWA 라운드테이블",
-          "url": "https://www.ccxap.com/zh-hans/news_and_events/detail/1244/",
-          "status": "failed",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "HTTP Error 307: Temporary Redirect"
-        },
-        {
-          "id": "recovery-2bf0b33478602ed091067489",
-          "name": "CCXAP RWA 라운드테이블",
-          "url": "https://www.ccxap.com/",
-          "status": "failed",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "HTTP Error 307: Temporary Redirect"
-        },
-        {
-          "id": "recovery-2279ad1f3b41efeb14e21fdf",
-          "name": "CCXAP RWA 라운드테이블",
-          "url": "https://www.ccxap.com/sitemap.xml",
-          "status": "ok",
-          "method": "sitemap",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-c91f9d71f5793b4f8033ddc9",
-          "name": "Hong Kong Digital Finance Summit · HKIFA",
-          "url": "https://hkifa.org.hk/webinar-project-ensemble-and-fund-tokenisation-in-hong-kong/",
-          "status": "ok",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-32a79c8d6246d4838c16a704",
-          "name": "Hong Kong Digital Finance Summit · HKIFA",
-          "url": "https://hkifa.org.hk/",
-          "status": "ok",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-e2a4c285fe4b92ea16bf1bb8",
-          "name": "Hong Kong Digital Finance Summit · HKIFA",
-          "url": "https://hkifa.org.hk/sitemap.xml",
-          "status": "ok",
-          "method": "sitemap",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-d9045d2e9522f2095ef7b290",
-          "name": "Hong Kong Digital Finance Summit · HKIFA",
-          "url": "https://hkifa.org.hk/post-sitemap.xml",
-          "status": "ok",
-          "method": "sitemap",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-b63152cc1d784504fe754c84",
-          "name": "Hong Kong Digital Finance Summit · HKIFA",
-          "url": "https://hkifa.org.hk/hkifa-19th-annual-conference/",
-          "status": "ok",
-          "method": "fallback_link",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-2a929c05abd62e4804338b06",
-          "name": "Asia Onchain Finance Summit · 홍콩 사이드행사",
-          "url": "https://www.kun.global/en/newsroom/26",
-          "status": "ok",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-f149df12aed006ce93c3441e",
-          "name": "Asia Onchain Finance Summit · 홍콩 사이드행사",
-          "url": "https://www.kun.global/",
-          "status": "ok",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-67a9cf72ed015b2993861f7f",
-          "name": "Asia Onchain Finance Summit · 홍콩 사이드행사",
-          "url": "https://www.kun.global/sitemap.xml",
-          "status": "failed",
-          "method": "sitemap",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "Sitemap parse failed: not well-formed (invalid token): line 6, column 110"
-        },
-        {
-          "id": "recovery-67a76bd704e3b96c43a2ea2a",
-          "name": "CryptoFi Forum · MetaEra",
-          "url": "https://luma.com/MetaEra",
-          "status": "ok",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-626b8b36a1a0a7d7e57be0eb",
-          "name": "CryptoFi Forum · MetaEra",
-          "url": "https://luma.com/",
-          "status": "ok",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-e53d60e72c5cbf3cd4f7bd8f",
-          "name": "CryptoFi Forum · MetaEra",
-          "url": "https://luma.com/sitemap.xml",
-          "status": "failed",
-          "method": "sitemap",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "HTTP Error 404: Not Found"
-        },
-        {
-          "id": "recovery-982ad141e0fbee0bfebbaf39",
-          "name": "TEAMZ Summit",
-          "url": "https://www.teamz.co.jp/",
-          "status": "ok",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-aecfb2e437c40438b5b5aa7d",
-          "name": "TEAMZ Summit",
-          "url": "https://www.teamz.co.jp/2027/the-program",
-          "status": "ok",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-500b6284348e61679d374937",
-          "name": "TEAMZ Summit",
-          "url": "https://www.teamz.co.jp/sitemap.xml",
-          "status": "failed",
-          "method": "sitemap",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "Response exceeded safety limit"
-        },
-        {
-          "id": "recovery-20ca27a42305745cacf9db03",
-          "name": "TEAMZ Summit",
-          "url": "https://www.teamz.co.jp/news/teamz-international-tour-road-to-teamz-summit-2027",
-          "status": "ok",
-          "method": "fallback_link",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-5128ac4408d7da07183e647f",
-          "name": "WebX · IVS Crypto",
-          "url": "https://webx-asia.com/",
-          "status": "failed",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "Redirect left the known source host; manual approval required"
-        },
-        {
-          "id": "recovery-02a9448098449e08335ce284",
-          "name": "WebX · IVS Crypto",
-          "url": "https://webx-asia.com/sitemap.xml",
-          "status": "failed",
-          "method": "sitemap",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "Redirect left the known source host; manual approval required"
-        },
-        {
-          "id": "recovery-c35bf0ba7828fd76127c0839",
-          "name": "GFTN Forum Japan · Japan ETF Conference",
-          "url": "https://gftn.co/",
-          "status": "ok",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-1becf9372a674fc25385aa32",
-          "name": "GFTN Forum Japan · Japan ETF Conference",
-          "url": "https://gftn.co/what-we-do/programmes/capital-meets-policy-dialogue",
-          "status": "ok",
-          "method": "known_page",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        },
-        {
-          "id": "recovery-c7cbf76b91291554a2215204",
-          "name": "GFTN Forum Japan · Japan ETF Conference",
-          "url": "https://gftn.co/sitemap.xml",
-          "status": "failed",
-          "method": "sitemap",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00",
-          "error": "Response exceeded safety limit"
-        },
-        {
-          "id": "recovery-6548c46d367be0a2dde2565a",
-          "name": "GFTN Forum Japan · Japan ETF Conference",
-          "url": "https://gftn.co/q-finex/quantum-finance-report-2026-2027",
-          "status": "ok",
-          "method": "fallback_link",
-          "checked_at": "2026-11-25T08:58:00.059465+00:00"
-        }
-      ]
     }
   ],
   "page_hashes": {
-    "https://www.calastone.com/events/": "",
-    "https://www.calastone.com/events": "",
+    "https://www.calastone.com/events/": "e0cf3e2675112691057aec11",
+    "https://www.calastone.com/events": "e0cf3e2675112691057aec11",
     "https://www.calastone.com/events/association-for-financial-professionals-2026-conference/": "",
     "https://www.finsum.jp/en_index.html": "ef386065d9c8ad57ba7922dd",
     "https://www.finsum.jp/en_speakers.html": "",
@@ -27609,8 +27773,9 @@
     "https://asia.money2020.com/program/call-for-content": "8edaaf842559c54a559f20cd",
     "https://www.digitalassetsasia.net/": "",
     "https://event.nikkei.com/finsum/2026/": "",
-    "https://event.nikkei.com/finsum/2025/": ""
+    "https://event.nikkei.com/finsum/2025/": "",
+    "https://www.calastone.com/events/webinar-etfs-unlocking-new-opportunities-for-uk-investment-platforms/": "71304279073a20741b0e23a0"
   },
   "last_success_at": null,
-  "recovery_cursor": 424
+  "recovery_cursor": 432
 }
